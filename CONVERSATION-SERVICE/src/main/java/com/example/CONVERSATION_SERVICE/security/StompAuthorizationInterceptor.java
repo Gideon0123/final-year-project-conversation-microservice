@@ -21,11 +21,10 @@ public class StompAuthorizationInterceptor
             MessageChannel channel
     ) {
 
-        StompHeaderAccessor accessor =
-                MessageHeaderAccessor.getAccessor(
-                        message,
-                        StompHeaderAccessor.class
-                );
+        StompHeaderAccessor accessor = MessageHeaderAccessor.getAccessor(
+                message,
+                StompHeaderAccessor.class
+        );
 
         if (accessor == null) {
             return message;

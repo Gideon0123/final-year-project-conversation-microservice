@@ -108,3 +108,4 @@ public class UserPresenceServiceImpl implements UserPresenceService {
         return Set.copyOf(sessions);
     }
 }
+//THE USER PRESENCE IS STILL NOT WORKING. WEN COME BACK, WORK ON IT.
